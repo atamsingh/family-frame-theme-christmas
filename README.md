@@ -8,6 +8,6 @@ with gold.
 
 ## Install
 
-In your frame, open Settings, Themes, Add a theme, and paste `atamsingh/family-frame-christmas`.
+In your frame, open Settings, Themes, Add a theme, and paste `atamsingh/family-frame-theme-christmas`.
 
 It only uses fonts that come with every frame. The pictures were drawn for this theme.
