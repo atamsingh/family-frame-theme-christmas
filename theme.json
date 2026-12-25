@@ -1,0 +1,57 @@
+{
+  "id": "christmas",
+  "name": "Christmas",
+  "description": "Gift-tag cards by day, tree lights and snow from five o'clock",
+  "version": "1.0.0",
+  "contract": 1,
+  "vars": {
+    "--radius": "calc(var(--cell, 60px) * 0.22)",
+    "--font-display": "Fredoka Variable"
+  },
+  "looks": [
+    {
+      "from": 7,
+      "dark": false,
+      "cards": [
+        "#fffaf1",
+        "#eaf4e8",
+        "#fdebe6"
+      ],
+      "vars": {
+        "--backdrop": "url(lights-day.svg) top / max(110px, 11%) auto repeat-x, url(snow-day.svg) bottom / 100% 14% no-repeat, url(trees-day.svg) 50% 94% / auto 24% repeat-x, url(flakes.svg) 0 0 / 400px, linear-gradient(#8f1626, #c23a3f 85%)",
+        "--bg": "#fff8ee",
+        "--card": "#fffaf1",
+        "--field": "#f4e6d8",
+        "--ink": "#2b1512",
+        "--dim": "#6b4a43",
+        "--line": "#dcc3b4",
+        "--accent": "#0f5c3c",
+        "--on-accent": "#ffffff",
+        "--danger": "#a8152a",
+        "--card-shadow": "0 6px 20px rgb(60 6 14 / 0.35)"
+      }
+    },
+    {
+      "from": 17,
+      "dark": true,
+      "cards": [
+        "#123a2d",
+        "#4a1420"
+      ],
+      "vars": {
+        "--backdrop": "url(lights-night.svg) top / max(110px, 11%) auto repeat-x, url(snow-night.svg) bottom / 100% 14% no-repeat, url(trees-night.svg) 50% 94% / auto 24% repeat-x, url(flakes.svg) 0 0 / 400px, linear-gradient(#061a24, #1b4a50 85%)",
+        "--bg": "#0b261e",
+        "--card": "#123a2d",
+        "--field": "#2a4a3e",
+        "--ink": "#fff6e6",
+        "--dim": "#d3cdb9",
+        "--line": "#5a6a58",
+        "--accent": "#ffd166",
+        "--on-accent": "#2b1a05",
+        "--danger": "#ffaea4",
+        "--card-border": "calc(var(--cell, 60px) * 0.025) solid rgb(255 209 102 / 0.45)",
+        "--card-shadow": "0 6px 24px rgb(0 0 0 / 0.35)"
+      }
+    }
+  ]
+}
